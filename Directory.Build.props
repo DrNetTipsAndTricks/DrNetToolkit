@@ -43,8 +43,9 @@
   </PropertyGroup>
 
   <!-- Include PolySharp to generate polyfills for all projects (on their .NET Standard 2.x targets) -->
+  <!-- Version is managed centrally in Directory.Packages.props -->
   <ItemGroup>
-    <PackageReference Include="PolySharp" Version="1.*">
+    <PackageReference Include="PolySharp">
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>build; analyzers</IncludeAssets>
     </PackageReference>
